@@ -1,0 +1,14 @@
+- [ ] 1.1 Repo and notes files
+- [ ] 1.2 Install Clayzo and sign in
+- [ ] 1.3 Check agent sees its skills
+- [ ] 2.1 Write the brief
+- [ ] 2.2 First generation
+- [ ] 2.3 Review frames and fix
+- [ ] 3.1 Cursor reaction
+- [ ] 3.2 Embed live in the page
+- [ ] 3.3 Compare weight to a video
+- [ ] 4.1 Export MP4
+- [ ] 4.2 One-page issues summary
+- [ ] 5.1 Deploy
+- [ ] 5.2 README and resume bullets
+- [ ] 5.3 Send the link
